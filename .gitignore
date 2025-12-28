@@ -1,0 +1,47 @@
+# Environment Variables
+.env
+*.env
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Truffle
+build/contracts/*.json
+!build/contracts/Voting.json
+!build/contracts/Migrations.json
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+Thumbs.db
+.DS_Store
+
+# MongoDB
+*.lock
+
+# Testing
+coverage/
+.nyc_output/
