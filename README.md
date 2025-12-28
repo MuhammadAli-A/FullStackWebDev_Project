@@ -233,6 +233,7 @@ This project is licensed under the ISC License - see the [LICENSE](LICENSE) file
 ## 👥 Authors
 
 - **Muhammad Ali** - [GitHub](https://github.com/MuhammadAli-A)
+- **Muhammad Hassan** 
 
 ## 🙏 Acknowledgments
 
@@ -243,7 +244,9 @@ This project is licensed under the ISC License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-For support, email your-email@example.com or open an issue in the GitHub repository.
+For support, email: 233510@students.au.edu.pk ,
+233516@students.au.edu.pk
+
 
 ## 🔮 Future Enhancements
 
